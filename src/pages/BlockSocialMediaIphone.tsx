@@ -9,9 +9,9 @@ import { SITE } from "@/config/site";
 import { blogPostSchema } from "@/lib/schema";
 import { getRoute } from "@/prerender-routes";
 
-const title = "How to Block Social Media on iPhone (So It Actually Holds)";
+const title = "How to Block Social Media on iPhone (5 Methods That Hold)";
 const description =
-  "Most guides block the app and leave the website open. Here are five methods for iPhone, ranked by how hard each one is to tap past.";
+  "Blocking the app leaves the website open. Here are five ways to block social media on iPhone, ranked by how hard each one is to tap past.";
 const path = "/blog/block-social-media-iphone";
 
 const faqs = [
@@ -26,19 +26,19 @@ const faqs = [
       "Yes. Screen Time App Limits, website blocking, and reinstall restrictions are all built into iOS at no cost. The limitation isn't price; it's that you hold the passcode.",
   },
   {
-    question: "Why can I still use TikTok or Instagram after blocking the app?",
+    question: "Why can I still use social media after blocking the app?",
     answer:
-      "Because you blocked only the app. Both platforms run fully in Safari. Add tiktok.com and instagram.com under Never Allow to close that route.",
+      "Because you blocked only the app. The browser version can remain available. Add the matching website domains under Never Allow to close that route.",
   },
   {
-    question: "How do I block Instagram but keep my messages?",
+    question: "How do I block social media but keep my messages?",
     answer:
-      "You can't split them inside Instagram; blocking the app blocks DMs too. Most people switch to a different messaging app for the contacts that matter, then block Instagram fully.",
+      "An app-level block also blocks messages inside that app. Keep a separate messaging app available for the contacts that matter, and block only the social apps that distract you.",
   },
   {
-    question: "Can I block Instagram Reels without blocking Instagram?",
+    question: "Can Screen Time block only part of a social media app?",
     answer:
-      "Not through Instagram or iOS. There's no official setting to disable Reels, and Screen Time can't block part of an app. Only specialised third-party tools attempt it.",
+      "No. Screen Time blocks whole apps rather than individual feeds or screens. For platform-specific controls and their limitations, use the dedicated guides above.",
   },
   {
     question: "How do I block social media only at night?",
@@ -49,39 +49,6 @@ const faqs = [
     question: "What's the best way to block social media permanently on iPhone?",
     answer:
       "Delete the apps, block reinstalls, block the websites, and add a blocker without an override button. Any single layer on its own can be undone in under a minute.",
-  },
-];
-
-const tableRows = [
-  {
-    platform: "Instagram",
-    app: "App Limit or delete",
-    domains: "instagram.com",
-    gotcha: "Reels can't be disabled separately; Instagram has no setting for it",
-  },
-  {
-    platform: "TikTok",
-    app: "App Limit or delete",
-    domains: "tiktok.com, tiktokv.com",
-    gotcha: "Browser version works fully without the app",
-  },
-  {
-    platform: "YouTube",
-    app: "App Limit",
-    domains: "youtube.com, m.youtube.com",
-    gotcha: "Blocking the domain also breaks embedded videos on other sites",
-  },
-  {
-    platform: "Reddit",
-    app: "App Limit or delete",
-    domains: "reddit.com, old.reddit.com",
-    gotcha: "Old Reddit is a separate domain and stays open otherwise",
-  },
-  {
-    platform: "X / Twitter",
-    app: "App Limit",
-    domains: "x.com, twitter.com",
-    gotcha: "Both domains are live — blocking one leaves the other",
   },
 ];
 
@@ -109,7 +76,7 @@ const BlockSocialMediaIphone = () => {
             <PostDates path={path} showModified className="mt-4" />
           </header>
 
-          <p>Most guides on how to block social media on iPhone tell you to set a Screen Time limit and stop there. Then you hit the limit, open Safari, and Instagram loads anyway.</p>
+          <p>Most guides on how to block social media on iPhone tell you to set a Screen Time limit and stop there. Then you hit the limit, open Safari, and the same feed loads anyway.</p>
           <p>Here's the rule every guide skips: blocking the app is only half a block. Every major social platform has a full browser version, so a real block is always two blocks: the app and the website.</p>
           <p>Here are the methods that work, from free to strongest.</p>
 
@@ -117,8 +84,8 @@ const BlockSocialMediaIphone = () => {
           <p>The built-in option, free on every iPhone.</p>
           <ul>
             <li>Settings → Screen Time → App Limits → Add Limit</li>
-            <li>Select Social, or pick individual apps like Instagram and TikTok</li>
-            <li>Set the limit — on recent iOS versions, you can set it to zero for a full block</li>
+            <li>Select Social, or pick the individual apps that distract you</li>
+            <li>Set the limit: on recent iOS versions, you can set it to zero for a full block</li>
             <li>Turn on Block at End of Limit</li>
             <li>Set a Screen Time passcode under Lock Screen Time Settings</li>
           </ul>
@@ -127,16 +94,8 @@ const BlockSocialMediaIphone = () => {
           <h2>Method 2: Block social media websites in Safari</h2>
           <p>This is the step almost everyone misses, and it's the one that makes the block hold.</p>
           <p>Settings → Screen Time → Content & Privacy Restrictions → Content Restrictions → Web Content → Limit Adult Websites, then add domains under Never Allow.</p>
-          <h3>Add all of these:</h3>
-          <ul>
-            <li>instagram.com</li>
-            <li>tiktok.com</li>
-            <li>youtube.com</li>
-            <li>reddit.com and old.reddit.com</li>
-            <li>x.com and twitter.com</li>
-            <li>facebook.com and m.facebook.com</li>
-          </ul>
-          <p>People report that TikTok "still works" after blocking it because they block the app without the website. Add both every time.</p>
+          <p>Add every domain used by the apps you block, including alternate and mobile addresses. The dedicated guides below list the domains for each platform.</p>
+          <p>Blocking the app without its website leaves a browser route open. Add both every time.</p>
 
           <h2>Method 3: Delete the app and block reinstalls</h2>
           <p>If you don't need the account on your phone, the cleanest option is to remove it.</p>
@@ -144,7 +103,7 @@ const BlockSocialMediaIphone = () => {
             <li>Long-press the app → Remove App → Delete App</li>
             <li>Settings → Screen Time → Content & Privacy Restrictions → iTunes & App Store Purchases → Installing Apps → Don't Allow</li>
           </ul>
-          <p>Without step two, the App Store is one search away at 1 am. With it, reinstalling requires turning the restriction off first — a small but real barrier.</p>
+          <p>Without step two, the App Store is one search away at 1 am. With it, reinstalling requires turning the restriction off first, a real barrier.</p>
 
           <h2>Method 4: Block social media with DNS filtering</h2>
           <p>DNS services like NextDNS, CleanBrowsing, or OpenDNS block social platforms across every device on your network, and they're hard to bypass casually.</p>
@@ -156,29 +115,17 @@ const BlockSocialMediaIphone = () => {
           <p>A dedicated iPhone app blocker fixes that by making the unlock cost something. That's what Pause does: no pause button to tap, a challenge before access instead of a one-tap escape, daily limits that hold instead of quietly resetting, and website blocking alongside app blocking so Safari isn't a side door.</p>
           <p><a href={SITE.appStoreUrl} className="font-semibold text-accent transition-opacity hover:opacity-80">Download Pause for iPhone</a> if you already know you're the one who bypasses.</p>
 
-          <h2>Quick reference: blocking each platform</h2>
-          <div className="my-10 overflow-x-auto">
-            <table className="w-full min-w-[560px] text-left text-sm">
-              <thead>
-                <tr className="border-b border-border text-xs uppercase tracking-wider text-muted-foreground">
-                  <th className="py-3 pr-4 font-semibold">Platform</th>
-                  <th className="py-3 pr-4 font-semibold">Block the app</th>
-                  <th className="py-3 pr-4 font-semibold">Also block these</th>
-                  <th className="py-3 font-semibold">Gotcha</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-border">
-                {tableRows.map((row) => (
-                  <tr key={row.platform} className="align-top">
-                    <td className="py-3 pr-4 font-semibold">{row.platform}</td>
-                    <td className="py-3 pr-4 text-muted-foreground">{row.app}</td>
-                    <td className="py-3 pr-4 text-muted-foreground">{row.domains}</td>
-                    <td className="py-3 text-muted-foreground">{row.gotcha}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <h2>Platform-specific guides</h2>
+          <h3>Instagram</h3>
+          <p>Blocking the app leaves its website and Threads available unless you cover them too. For the complete setup, see <Link to="/blog/block-instagram-iphone">how to block Instagram on iPhone</Link>.</p>
+          <h3>TikTok</h3>
+          <p>An app limit alone leaves the browser version open, and in-app reminders can be dismissed. For the app and website setup, see <Link to="/blog/block-tiktok-iphone">how to block TikTok on iPhone</Link>.</p>
+          <h3>YouTube</h3>
+          <p>Blocking the whole app is different from limiting Shorts, and website access needs its own block. For the options and their limits, see <Link to="/blog/block-youtube-iphone">how to block YouTube on iPhone</Link>.</p>
+          <h3>Reddit</h3>
+          <p>The main website and its old interface can remain accessible after an app block. For the full domain list and setup, see <Link to="/blog/block-reddit-iphone">how to block Reddit on iPhone</Link>.</p>
+          <h3>X</h3>
+          <p>The old Twitter address still works, so blocking only the app or one domain leaves another route open. For every address to cover, see <Link to="/blog/block-x-twitter-iphone">how to block X on iPhone</Link>.</p>
 
           <h2>Which method should you use?</h2>
           <p>Match the method to how you fail:</p>

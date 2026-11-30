@@ -436,12 +436,12 @@ const Blog = () => {
               <p className="text-sm font-semibold text-accent">Screen Time</p>
               <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
                 <Link to="/blog/block-social-media-iphone" className="transition-colors hover:text-accent">
-                  How to Block Social Media on iPhone (Instagram, TikTok, YouTube, Reddit, X)
+                  How to Block Social Media on iPhone (5 Methods That Hold)
                 </Link>
               </h3>
               <PostDates path="/blog/block-social-media-iphone" className="mt-3" />
               <p className="mt-4 leading-relaxed text-muted-foreground">
-                Most guides block the app and leave the website open. Here are five methods for iPhone, ranked by how hard each one is to tap past.
+                Blocking the app leaves the website open. Here are five ways to block social media on iPhone, ranked by how hard each one is to tap past.
               </p>
               <Link
                 to="/blog/block-social-media-iphone"

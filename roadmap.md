@@ -127,3 +127,9 @@
 
 - [x] Add the six supplied FAQs and matching schema; confirm newest blog entry and page-specific sitemap date
 - [x] Verify raw HTML without JavaScript, accordion behavior and sequential ItemList positions
+
+# Social media hub targeting
+
+- [x] Update hub metadata, heading and blog card; replace platform detail with short dedicated-guide links
+- [x] Confirm Instagram's leading query and add its link to the hub
+- [x] Verify raw head, platform-free targeting and the sitewide Instagram anchor audit

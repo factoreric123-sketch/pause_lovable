@@ -69,6 +69,7 @@ const BlockInstagramIphone = () => {
           <p>And even if you block both, there is a third door almost nobody mentions. Threads uses your Instagram account, has its own app, its own domain, and its own feed. Block Instagram without blocking Threads, and Meta just moves you sideways.</p>
 
           <p>Here is how to block Instagram properly on iPhone, free, including the parts other guides leave out.</p>
+          <p>For methods that cover more than one platform, see how to <Link to="/blog/block-social-media-iphone">block social media on iPhone</Link>.</p>
 
           <h2>Why blocking the Instagram app is not enough</h2>
 
