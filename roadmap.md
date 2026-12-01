@@ -133,3 +133,8 @@
 - [x] Update hub metadata, heading and blog card; replace platform detail with short dedicated-guide links
 - [x] Confirm Instagram's leading query and add its link to the hub
 - [x] Verify raw head, platform-free targeting and the sitewide Instagram anchor audit
+
+# Empty Screen Time report article
+
+- [x] Add supplied article, exact metadata, six FAQs, dates and discovery entries
+- [x] Verify navigation, desktop/mobile layout, schema and answers without JavaScript

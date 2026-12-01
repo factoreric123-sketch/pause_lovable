@@ -38,6 +38,17 @@ const Blog = () => {
             <article className="surface-card surface-card-hover p-7 sm:p-9">
               <p className="text-sm font-semibold text-accent">Screen Time</p>
               <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
+                <Link to="/blog/screen-time-not-showing" className="transition-colors hover:text-accent">Screen Time Not Showing or Not Available for 7 Days?</Link>
+              </h3>
+              <PostDates path="/blog/screen-time-not-showing" className="mt-3" />
+              <p className="mt-4 leading-relaxed text-muted-foreground">Screen Time only records while App and Website Activity is on. Here is what an empty report means, what the 7 day message means, and how to fix each.</p>
+              <Link to="/blog/screen-time-not-showing" className="mt-6 inline-flex items-center gap-2 font-semibold text-accent transition-opacity hover:opacity-80">
+                Read article <ArrowRight className="h-4 w-4" />
+              </Link>
+            </article>
+            <article className="surface-card surface-card-hover p-7 sm:p-9">
+              <p className="text-sm font-semibold text-accent">Screen Time</p>
+              <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
                 <Link to="/blog/iphone-dumbphone-mode" className="transition-colors hover:text-accent">Can You Turn Your iPhone Into a Dumbphone? (2026)</Link>
               </h3>
               <PostDates path="/blog/iphone-dumbphone-mode" className="mt-3" />
