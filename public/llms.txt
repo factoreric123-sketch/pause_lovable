@@ -12,6 +12,7 @@
 An App List is a group of selected apps and supported websites. Pause requires no account, shows no ads, and is available free on the iPhone App Store.
 
 ## Pages
+- How to Block Apps at Certain Times on iPhone (2026): https://pauseappblocker.com/blog/block-apps-at-certain-times-iphone
 - Screen Time Not Showing or Not Available for 7 Days?: https://pauseappblocker.com/blog/screen-time-not-showing
 - Can You Turn Your iPhone Into a Dumbphone? (2026): https://pauseappblocker.com/blog/iphone-dumbphone-mode
 - How to Block X (Twitter) on iPhone: App and Website: https://pauseappblocker.com/blog/block-x-twitter-iphone
