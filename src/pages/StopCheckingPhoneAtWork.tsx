@@ -70,7 +70,7 @@ const StopCheckingPhoneAtWork = () => {
           <ol>
             <li><strong>Find your actual problem apps.</strong> Open Settings, then Screen Time, and look at last week’s breakdown rather than the total. Most people guess wrong about which app is costing them the most. You usually need three, not ten.</li>
             <li><strong>Block those three and their websites.</strong> Blocking the Instagram app while instagram.com loads in Safari does nothing except move the habit into your browser, which is already open on your work laptop anyway.</li>
-            <li><strong>Schedule it to your working hours.</strong> Not a session you have to remember to start. A schedule that runs from nine to five on weekdays without you doing anything. Anything that requires you to initiate it will fail on the day you most need it.</li>
+            <li><strong>Schedule it to your working hours.</strong> Not a session you have to remember to start. A schedule that runs from nine to five on weekdays without you doing anything. Anything that requires you to initiate it will fail on the day you most need it. Here is how to <Link to="/blog/block-apps-at-certain-times-iphone" className={linkClass}>block apps at certain times on iPhone</Link> with the built-in tools.</li>
             <li><strong>Turn off the override before you start.</strong> This matters more than the rest combined. If there is a pause or snooze button, you will press it at 3 pm. Decide in the morning while you still want to, not in the afternoon when you do not.</li>
           </ol>
           <p><Link to="/" className={linkClass}>Pause</Link> does this and is free. Set a Schedule for your working hours, turn unlocks off, and enable Strict Mode so the rules cannot be edited mid-session.</p>
