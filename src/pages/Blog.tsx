@@ -38,6 +38,17 @@ const Blog = () => {
             <article className="surface-card surface-card-hover p-7 sm:p-9">
               <p className="text-sm font-semibold text-accent">Screen Time</p>
               <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
+                <Link to="/blog/screen-time-not-syncing" className="transition-colors hover:text-accent">Screen Time Not Syncing Between Devices? How to Fix It</Link>
+              </h3>
+              <PostDates path="/blog/screen-time-not-syncing" className="mt-3" />
+              <p className="mt-4 leading-relaxed text-muted-foreground">Share Across Devices has to be on for every device separately, and it gets stuck. Here is how to fix it, and when you are better off turning it off.</p>
+              <Link to="/blog/screen-time-not-syncing" className="mt-6 inline-flex items-center gap-2 font-semibold text-accent transition-opacity hover:opacity-80">
+                Read article <ArrowRight className="h-4 w-4" />
+              </Link>
+            </article>
+            <article className="surface-card surface-card-hover p-7 sm:p-9">
+              <p className="text-sm font-semibold text-accent">Screen Time</p>
+              <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
                 <Link to="/blog/block-apps-at-certain-times-iphone" className="transition-colors hover:text-accent">How to Block Apps at Certain Times on iPhone (2026)</Link>
               </h3>
               <PostDates path="/blog/block-apps-at-certain-times-iphone" className="mt-3" />

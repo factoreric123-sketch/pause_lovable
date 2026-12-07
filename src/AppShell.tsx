@@ -11,6 +11,7 @@ import Terms from "./pages/Terms";
 import Contact from "./pages/Contact";
 import FaqPage from "./pages/FaqPage";
 import Blog from "./pages/Blog";
+import ScreenTimeNotSyncing from "./pages/ScreenTimeNotSyncing";
 import BlockAppsAtCertainTimesIphone from "./pages/BlockAppsAtCertainTimesIphone";
 import ScreenTimeNotShowing from "./pages/ScreenTimeNotShowing";
 import RemoveIgnoreLimitScreenTime from "./pages/RemoveIgnoreLimitScreenTime";
@@ -58,6 +59,7 @@ const AppShell = () => {
           <Route path="/contact" element={<Contact />} />
           <Route path="/faq" element={<FaqPage />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/screen-time-not-syncing" element={<ScreenTimeNotSyncing />} />
           <Route path="/blog/block-apps-at-certain-times-iphone" element={<BlockAppsAtCertainTimesIphone />} />
           <Route path="/blog/screen-time-not-showing" element={<ScreenTimeNotShowing />} />
           <Route path="/blog/iphone-dumbphone-mode" element={<IphoneDumbphoneMode />} />

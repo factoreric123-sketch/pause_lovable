@@ -8,6 +8,7 @@ export default defineTool({
   annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false },
   handler: () => {
     const links = {
+      screen_time_not_syncing: "https://pauseappblocker.com/blog/screen-time-not-syncing",
       block_apps_at_certain_times_iphone: "https://pauseappblocker.com/blog/block-apps-at-certain-times-iphone",
       screen_time_not_showing: "https://pauseappblocker.com/blog/screen-time-not-showing",
       iphone_dumbphone_mode: "https://pauseappblocker.com/blog/iphone-dumbphone-mode",
