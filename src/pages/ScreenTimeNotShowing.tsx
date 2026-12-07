@@ -81,7 +81,7 @@ const ScreenTimeNotShowing = () => {
           <h2>{"When the data is fine, and the numbers look wrong"}</h2>
           <p>{"Worth separating two complaints that get mixed. A blank report means collection is broken. A report full of figures that look impossible usually means collection is working and you are reading background activity, audio with the screen off, or another device's usage. Those have completely different fixes."}</p>
           <p>{"If your report is populated but the numbers do not match your sense of the day, that is the second problem, not this one."}</p>
-          <p>Related guides: <Link to="/blog/iphone-screen-time-wrong">what iPhone Screen Time measures</Link>, <Link to="/blog/screen-time-not-working">why Screen Time limits stop working</Link>, and <Link to="/blog/screen-time-passcode-backdoor">Screen Time passcode recovery</Link>.</p>
+          <p>Related guides: <Link to="/blog/iphone-screen-time-wrong">what iPhone Screen Time measures</Link>, <Link to="/blog/screen-time-not-working">why Screen Time limits stop working</Link>, <Link to="/blog/screen-time-not-syncing">Screen Time not syncing between devices</Link>, and <Link to="/blog/screen-time-passcode-backdoor">Screen Time passcode recovery</Link>.</p>
           <section className="mt-14 border-t border-border pt-8" aria-labelledby="report-faq">
             <h2 id="report-faq">Frequently asked questions</h2>
             <Accordion type="single" collapsible className="mt-6">

@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import Footer from "@/components/pause/Footer";
 import Navbar from "@/components/pause/Navbar";
 import PostDates from "@/components/pause/PostDates";
@@ -10,7 +11,14 @@ import { getRoute } from "@/prerender-routes";
 
 const path = "/blog/screen-time-not-syncing";
 const { title, description, headline } = getRoute(path);
-export const faqs: { question: string; answer: string }[] = [];
+export const faqs = [
+  { question: "What does Share Across Devices do?", answer: "It syncs Screen Time settings and reports across every Apple device signed in to the same Apple Account, so limits set on one apply to all of them and usage is reported as one combined figure. With it off, each device keeps its own separate settings and report." },
+  { question: "Why is Screen Time not syncing between my iPhone and Mac?", answer: "Usually because Share Across Devices is only on for one of them. It has to be enabled separately on each device, under Settings on iPhone and System Settings on Mac. The other common cause is the two devices using different Apple Accounts, which no toggle will fix." },
+  { question: "How do I force Screen Time to re-sync?", answer: "Switch Share Across Devices off, wait about thirty seconds, then switch it back on, repeating this on every device rather than only the one that looks wrong. If that fails, turn Screen Time off entirely on the affected device and set it up again, noting your limits first because they will be cleared." },
+  { question: "Should I turn Share Across Devices on or off?", answer: "On if you want one combined report and limits that apply everywhere. Off if you want accurate numbers for each device separately, or if you use a third-party app blocker, since the setting has a reputation for interfering with apps that run on the Screen Time framework." },
+  { question: "Why does my Screen Time show usage from another device?", answer: "Because Share Across Devices is on and the report is combining everything on that Apple Account. This is working as designed rather than a fault, and it is the usual explanation when the daily total looks far higher than the time you actually spent on your phone." },
+  { question: "Does it sync instantly?", answer: "No. Changes and usage data can take a while to appear on other devices, and a device that has been offline will not report until it reconnects. Give it a few hours of normal use before concluding something is broken, especially right after enabling the setting." },
+];
 const schema = blogPostSchema(path, faqs, true);
 
 const ScreenTimeNotSyncing = () => {
@@ -55,6 +63,17 @@ const ScreenTimeNotSyncing = () => {
           <p>{"Turn it off if you use a third-party app blocker. The setting has a reputation for interfering with apps built on the Screen Time framework, and if your blocker behaves oddly this is worth ruling out early."}</p>
           <p>{"And if your report has gone completely \u201c"}<Link to="/blog/screen-time-not-showing">empty rather than merely wrong</Link>{"\u201d, that is a different problem with different causes."}</p>
           <p>{"Pause works on a single iPhone and does not depend on this setting, so turning it off costs you nothing on that side."}</p>
+          <section className="mt-14 border-t border-border pt-8" aria-labelledby="not-syncing-faq">
+            <h2 id="not-syncing-faq">Frequently asked questions</h2>
+            <Accordion type="single" collapsible className="mt-6">
+              {faqs.map((faq, index) => (
+                <AccordionItem key={faq.question} value={`faq-${index}`}>
+                  <AccordionTrigger className="text-left text-base font-semibold">{faq.question}</AccordionTrigger>
+                  <AccordionContent forceMount className="leading-relaxed text-muted-foreground">{faq.answer}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </section>
         </article>
       </main>
       <Footer />
