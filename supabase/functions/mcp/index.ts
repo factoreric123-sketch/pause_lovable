@@ -42,6 +42,7 @@ var get_site_links_default = defineTool2({
   annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false },
   handler: () => {
     const links = {
+      thirty_day_phone_reset: "https://pauseappblocker.com/blog/30-day-phone-reset",
       screen_time_not_syncing: "https://pauseappblocker.com/blog/screen-time-not-syncing",
       block_apps_at_certain_times_iphone: "https://pauseappblocker.com/blog/block-apps-at-certain-times-iphone",
       screen_time_not_showing: "https://pauseappblocker.com/blog/screen-time-not-showing",

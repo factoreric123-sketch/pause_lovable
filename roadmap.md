@@ -138,3 +138,8 @@
 
 - [x] Add supplied article, exact metadata, six FAQs, dates and discovery entries
 - [x] Verify navigation, desktop/mobile layout, schema and answers without JavaScript
+
+# 30-day phone reset article
+
+- [x] Add supplied article, exact metadata, today’s dates and discovery entries without FAQs
+- [x] Verify raw HTML, linked schema, blog order and desktop/mobile navigation
