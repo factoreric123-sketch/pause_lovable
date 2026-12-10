@@ -92,6 +92,8 @@ const ReduceScreenTimeNewYear = () => {
           <p>A broken week is not a failed resolution; it is a normal week. The people who keep their screen time down are not the ones who never slip. They are the ones who did not conclude anything from slipping.</p>
           <p>If it happens, change one thing about the setup rather than abandoning it. Move the schedule an hour earlier. Add the app you forgot. Turn off the unlock you left on. Then carry on. If evenings are the hard part, read <Link to="/blog/stop-scrolling-at-night" className={linkClass}>how to stop scrolling in bed at night</Link>.</p>
 
+          <p>For a week-by-week approach, see the <Link to="/blog/30-day-phone-reset" className={linkClass}>30-day phone reset plan</Link>.</p>
+
           <h2>FAQs</h2>
           <div className="divide-y divide-border border-y border-border">
             {faqs.map(({ question, answer }) => (
