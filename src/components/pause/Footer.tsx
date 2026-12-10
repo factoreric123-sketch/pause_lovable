@@ -47,20 +47,39 @@ const Footer = () => (
 
       <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-border/60 pt-6 text-xs text-muted-foreground/70">
         <span>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</span>
-        <a
-          href="https://fazier.com/launches/pauseappblocker.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Pause on Fazier"
-        >
-          <img
-            src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=neutral"
-            width={120}
-            alt="Fazier badge"
-            className="h-auto w-[120px]"
-            loading="lazy"
-          />
-        </a>
+        <div className="flex flex-wrap items-center gap-5">
+          <a
+            href="https://fazier.com/launches/pauseappblocker.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Pause on Fazier"
+            className="opacity-60 transition-opacity hover:opacity-100"
+          >
+            <img
+              src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=neutral"
+              width={120}
+              alt="Fazier badge"
+              className="h-auto w-[120px]"
+              loading="lazy"
+            />
+          </a>
+          <a
+            href="https://twelve.tools"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Featured on Twelve Tools"
+            className="opacity-60 grayscale invert transition-opacity hover:opacity-90"
+          >
+            <img
+              src="https://twelve.tools/badge0-white.svg"
+              width={148}
+              height={40}
+              alt="Featured on Twelve Tools"
+              className="h-auto w-[104px]"
+              loading="lazy"
+            />
+          </a>
+        </div>
       </div>
     </div>
   </footer>
