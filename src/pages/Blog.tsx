@@ -36,6 +36,17 @@ const Blog = () => {
           <h2 id="latest-articles" className="text-2xl font-bold">Latest</h2>
           <div className="mt-6 grid max-w-3xl gap-6">
             <article className="surface-card surface-card-hover p-7 sm:p-9">
+              <p className="text-sm font-semibold text-accent">Social media</p>
+              <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
+                <Link to="/blog/block-snapchat-iphone" className="transition-colors hover:text-accent">How to Block Snapchat on iPhone Without Losing Streaks</Link>
+              </h3>
+              <PostDates path="/blog/block-snapchat-iphone" className="mt-3" />
+              <p className="mt-4 leading-relaxed text-muted-foreground">You cannot keep a streak and block Snapchat completely, because streaks need you to open the app. Here is the scheduled window that works instead.</p>
+              <Link to="/blog/block-snapchat-iphone" className="mt-6 inline-flex items-center gap-2 font-semibold text-accent transition-opacity hover:opacity-80">
+                Read article <ArrowRight className="h-4 w-4" />
+              </Link>
+            </article>
+            <article className="surface-card surface-card-hover p-7 sm:p-9">
               <p className="text-sm font-semibold text-accent">New year</p>
               <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
                 <Link to="/blog/30-day-phone-reset" className="transition-colors hover:text-accent">The 30-Day Phone Reset: A Week-by-Week Plan for January</Link>

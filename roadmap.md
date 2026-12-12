@@ -148,3 +148,8 @@
 
 - [x] Add six supplied FAQs and matching schema, plus the single reciprocal link
 - [x] Verify raw HTML, accordion behavior, unchanged surrounding content and discovery order
+
+# Snapchat blocking article
+
+- [x] Add supplied article, exact metadata, today's dates and discovery entries without FAQs
+- [x] Verify raw HTML, linked schema, blog order and desktop/mobile navigation
