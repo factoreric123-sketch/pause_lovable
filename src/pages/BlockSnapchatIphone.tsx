@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import Footer from "@/components/pause/Footer";
 import Navbar from "@/components/pause/Navbar";
 import PostDates from "@/components/pause/PostDates";
@@ -10,7 +11,15 @@ import { getRoute } from "@/prerender-routes";
 
 const path = "/blog/block-snapchat-iphone";
 const { title, description, headline } = getRoute(path);
-const schema = blogPostSchema(path, [], true);
+const faqs = [
+  { question: "Can you block Snapchat and keep your streaks?", answer: "Not completely. A streak only continues if you open the app and send a snap within 24 hours, so any block that runs all day ends the streak. The workable compromise is a short scheduled window each day with Snapchat blocked outside it." },
+  { question: "How do I block Snapchat on iPhone for free?", answer: "Screen Time covers it. Set an App Limit on Snapchat, called a Time Allowance on iOS 27, with blocking at the end of the limit, then add snapchat.com and web.snapchat.com under Web Content. Both are built into iOS at no cost." },
+  { question: "Does Snapchat have its own time limit setting?", answer: "No. Snapchat does not offer a usage limit for your own account, unlike TikTok and YouTube which both have in-app time tools. Anything you set has to come from Screen Time or a third-party blocker." },
+  { question: "Will I lose my streaks if I delete the Snapchat app?", answer: "Yes, unless you keep sending snaps another way before the 24 hours are up. Deleting the app does not delete your account, your friends or your history, so everything else survives and reinstalling restores it. The streaks are the one thing that does not wait for you." },
+  { question: "How do I block Snapchat in Safari?", answer: "Go to Settings, Screen Time, Content and Privacy Restrictions, Content Restrictions, Web Content, then add both snapchat.com and web.snapchat.com under Never Allow. Adding only snapchat.com leaves the web app reachable, and Screen Time's web filtering does not apply to Chrome or Firefox at all." },
+  { question: "How do I stop myself unblocking Snapchat?", answer: "Set a Screen Time passcode that is different from your unlock code, and have someone else choose it if you can. Then turn off Screen Time Passcode Recovery, otherwise you can reset that passcode yourself using your Apple Account regardless of who set it." },
+];
+const schema = blogPostSchema(path, faqs, true);
 
 const BlockSnapchatIphone = () => {
   useEffect(() => {
@@ -57,6 +66,17 @@ const BlockSnapchatIphone = () => {
           <p>{"Set a Screen Time passcode different from your unlock code, ideally chosen by someone else. Then check \""}<Link to="/blog/screen-time-passcode-backdoor">Screen Time Passcode Recovery</Link>{"\", because if it is active you can reset that passcode with your Apple Account even when a friend set it, which quietly undoes the whole arrangement."}</p>
           <p>{"If you want the window without managing four settings, a blocker with scheduled sessions and no override button does it in one place. Pause is free."}</p>
           <p>{"For the other platforms, see our guide to \""}<Link to="/blog/block-social-media-iphone">blocking social media on iPhone</Link>{"\"."}</p>
+          <section className="mt-14 border-t border-border pt-8" aria-labelledby="snapchat-faq">
+            <h2 id="snapchat-faq">Frequently asked questions</h2>
+            <Accordion type="single" collapsible className="mt-6">
+              {faqs.map((faq, index) => (
+                <AccordionItem key={faq.question} value={`faq-${index}`}>
+                  <AccordionTrigger className="text-left text-base font-semibold">{faq.question}</AccordionTrigger>
+                  <AccordionContent forceMount className="leading-relaxed text-muted-foreground">{faq.answer}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </section>
         </article>
       </main>
       <Footer />

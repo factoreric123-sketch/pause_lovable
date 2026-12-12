@@ -126,6 +126,8 @@ const BlockSocialMediaIphone = () => {
           <p>The main website and its old interface can remain accessible after an app block. For the full domain list and setup, see <Link to="/blog/block-reddit-iphone">how to block Reddit on iPhone</Link>.</p>
           <h3>X</h3>
           <p>The old Twitter address still works, so blocking only the app or one domain leaves another route open. For every address to cover, see <Link to="/blog/block-x-twitter-iphone">how to block X on iPhone</Link>.</p>
+          <h3>Snapchat</h3>
+          <p>Streaks make a full block harder to sustain, and the web version needs its own block. For a setup that accounts for both, see <Link to="/blog/block-snapchat-iphone">how to block Snapchat on iPhone</Link>.</p>
 
           <h2>Which method should you use?</h2>
           <p>Match the method to how you fail:</p>
