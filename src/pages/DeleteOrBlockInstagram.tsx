@@ -72,7 +72,7 @@ const DeleteOrBlockInstagram = () => {
           <p>{"Deleting the app is not deleting the account. Your photos, followers and messages all survive. So does the login. Reinstalling takes about nine seconds and everything is exactly as you left it."}</p>
           <p>{"The website never left. You can open instagram.com in any browser on the phone you just cleaned up. Deleting the app removes the icon, not the access."}</p>
           <p>{"Deleting the account is deliberately hard. By one count it takes 16 clicks and a month-long waiting period. That friction is designed, and it is the opposite of the friction you actually want."}</p>
-          <p>{"So the decision you think you are making, removing Instagram from your life, is usually a decision to remove the icon from your home screen for somewhere between four days and three weeks."}</p>
+          <p>{"So the decision you think you are making, removing Instagram from your life, is usually a decision to remove the icon from your home screen for somewhere between four days and three weeks. More on "}<Link to="/blog/stop-reinstalling-apps">why you keep reinstalling the app you deleted</Link>{"."}</p>
           <h2>{"When deleting is the right answer"}</h2>
           <p>{"Deletion works well, and better than blocking, in a specific situation: you do not need the DMs, you are not running anything on the account, and the app is a net negative rather than a mixed bag."}</p>
           <p>{"In that case, deleting the app is cleaner than any blocker, because there is nothing to configure and nothing to tap past. If you want to go further, deactivating the account hides it while keeping it recoverable, which is a reasonable middle step before anything permanent."}</p>

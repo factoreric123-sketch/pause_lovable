@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import Footer from "@/components/pause/Footer";
 import Navbar from "@/components/pause/Navbar";
 import PostDates from "@/components/pause/PostDates";
@@ -10,7 +11,15 @@ import { getRoute } from "@/prerender-routes";
 
 const path = "/blog/stop-reinstalling-apps";
 const { title, description, headline } = getRoute(path);
-const schema = blogPostSchema(path, [], true);
+const faqs = [
+  { question: "Why do I keep reinstalling apps I deleted?", answer: "Because deleting removes the icon and nothing else. Your account, friends, messages and history survive untouched, reinstalling takes seconds, and the website was available the whole time. The reinstall is usually triggered by a genuine need rather than a craving, which is what makes it feel reasonable at the time." },
+  { question: "How do I stop myself reinstalling apps on iPhone?", answer: "Set Installing Apps to Don't Allow under Settings, Screen Time, Content and Privacy Restrictions, iTunes and App Store Purchases, then lock it with a Screen Time passcode. Without the passcode you can undo the restriction as quickly as you could have reinstalled the app." },
+  { question: "Does blocking app installs stop all downloads?", answer: "Yes. It is a blanket restriction rather than a per-app one, so banking, travel, work and authentication apps are all affected too. Install everything you expect to need before turning it on, because repeatedly switching it off for legitimate downloads is how the restriction ends up permanently off." },
+  { question: "Does deleting an app delete my account?", answer: "No. Deleting the app from your phone leaves your account, photos, followers, messages and login completely intact. Deleting the account itself is a separate process on each platform, and on some it involves a waiting period before anything is permanent." },
+  { question: "Is it better to delete the app or block it?", answer: "Deleting is cleaner for apps you genuinely do not need. Blocking tends to last longer for anything you depend on, because the dependency is what pulls you back. If you have deleted and reinstalled the same app more than twice, that is good evidence you depend on part of it and blocking is the better fit." },
+  { question: "How long does the delete and reinstall cycle usually last?", answer: "Most people describe reinstalling within a few days to a couple of weeks, often prompted by a specific message or login rather than boredom. Some report running the same loop for years. The length tells you less than the repetition does, since a cycle that has run more than twice is unlikely to break on the next attempt without something changing." },
+];
+const schema = blogPostSchema(path, faqs, true);
 
 const StopReinstallingApps = () => {
   useEffect(() => {
@@ -56,6 +65,17 @@ const StopReinstallingApps = () => {
           <p>{"If the app stays installed but is blocked during the hours that matter, there is nothing to reinstall. The loop cannot run, because step one never happens. You also keep the messages and the account access that pulled you back in the first place, which is usually the real reason the deletion collapsed."}</p>
           <p>{"That is the argument for blocking rather than deleting, and we go through \""}<Link to="/blog/delete-or-block-instagram">when each one is the better choice</Link>{"\" separately."}</p>
           <p>{"Pause is free, so testing whether a block holds better than a deletion costs nothing."}</p>
+          <section className="mt-14 border-t border-border pt-8" aria-labelledby="reinstalling-faq">
+            <h2 id="reinstalling-faq">Frequently asked questions</h2>
+            <Accordion type="single" collapsible className="mt-6">
+              {faqs.map((faq, index) => (
+                <AccordionItem key={faq.question} value={`faq-${index}`}>
+                  <AccordionTrigger className="text-left text-base font-semibold">{faq.question}</AccordionTrigger>
+                  <AccordionContent forceMount className="leading-relaxed text-muted-foreground">{faq.answer}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </section>
         </article>
       </main>
       <Footer />
