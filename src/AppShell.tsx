@@ -11,6 +11,7 @@ import Terms from "./pages/Terms";
 import Contact from "./pages/Contact";
 import FaqPage from "./pages/FaqPage";
 import Blog from "./pages/Blog";
+import StopReinstallingApps from "./pages/StopReinstallingApps";
 import BlockSnapchatIphone from "./pages/BlockSnapchatIphone";
 import ThirtyDayPhoneReset from "./pages/ThirtyDayPhoneReset";
 import ScreenTimeNotSyncing from "./pages/ScreenTimeNotSyncing";
@@ -61,6 +62,7 @@ const AppShell = () => {
           <Route path="/contact" element={<Contact />} />
           <Route path="/faq" element={<FaqPage />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/stop-reinstalling-apps" element={<StopReinstallingApps />} />
           <Route path="/blog/block-snapchat-iphone" element={<BlockSnapchatIphone />} />
           <Route path="/blog/30-day-phone-reset" element={<ThirtyDayPhoneReset />} />
           <Route path="/blog/screen-time-not-syncing" element={<ScreenTimeNotSyncing />} />
