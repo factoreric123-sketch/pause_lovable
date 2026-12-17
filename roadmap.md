@@ -166,5 +166,5 @@
 
 # Reinstalling apps FAQs
 
-- [ ] Add supplied FAQs, matching schema and any requested links
-- [ ] Verify raw HTML, accordion behavior and discovery order
+- [x] Add six supplied FAQs, matching schema and the reciprocal Instagram link
+- [x] Verify raw HTML, accordion behavior and discovery order
