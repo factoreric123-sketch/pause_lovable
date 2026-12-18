@@ -168,3 +168,8 @@
 
 - [x] Add six supplied FAQs, matching schema and the reciprocal Instagram link
 - [x] Verify raw HTML, accordion behavior and discovery order
+
+# ChatGPT limit article
+
+- [x] Add supplied article, exact metadata, today's dates and discovery entries without FAQs
+- [x] Verify raw HTML, linked schema, blog order and desktop/mobile navigation

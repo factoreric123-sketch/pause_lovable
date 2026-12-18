@@ -38,6 +38,17 @@ const Blog = () => {
             <article className="surface-card surface-card-hover p-7 sm:p-9">
               <p className="text-sm font-semibold text-accent">App blockers</p>
               <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
+                <Link to="/blog/limit-chatgpt-use-iphone" className="transition-colors hover:text-accent">How to Limit Your ChatGPT Use on iPhone (Including Siri)</Link>
+              </h3>
+              <PostDates path="/blog/limit-chatgpt-use-iphone" className="mt-3" />
+              <p className="mt-4 leading-relaxed text-muted-foreground">Blocking the app and the website still leaves ChatGPT inside Siri. Here are the three settings, and what the research actually says about heavy use.</p>
+              <Link to="/blog/limit-chatgpt-use-iphone" className="mt-6 inline-flex items-center gap-2 font-semibold text-accent transition-opacity hover:opacity-80">
+                Read article <ArrowRight className="h-4 w-4" />
+              </Link>
+            </article>
+            <article className="surface-card surface-card-hover p-7 sm:p-9">
+              <p className="text-sm font-semibold text-accent">App blockers</p>
+              <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
                 <Link to="/blog/stop-reinstalling-apps" className="transition-colors hover:text-accent">Keep Reinstalling Apps You Deleted? How to Break the Loop</Link>
               </h3>
               <PostDates path="/blog/stop-reinstalling-apps" className="mt-3" />
