@@ -5,7 +5,7 @@ import { formatBlogDate } from "@/lib/blog-dates";
 
 // Approved first-added commit dates (UTC), with approved genuine-edit dates.
 const approvedDates = [
-  ["/blog/limit-chatgpt-use-iphone", "2026-12-18", "2026-12-18"],
+  ["/blog/limit-chatgpt-use-iphone", "2026-12-18", "2026-12-19"],
   ["/blog/stop-reinstalling-apps", "2026-12-16", "2026-12-16"],
   ["/blog/block-snapchat-iphone", "2026-12-12", "2026-12-12"],
   ["/blog/30-day-phone-reset", "2026-12-10", "2026-12-10"],

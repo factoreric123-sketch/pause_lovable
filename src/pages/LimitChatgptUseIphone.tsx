@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import Footer from "@/components/pause/Footer";
 import Navbar from "@/components/pause/Navbar";
 import PostDates from "@/components/pause/PostDates";
@@ -10,7 +11,15 @@ import { getRoute } from "@/prerender-routes";
 
 const path = "/blog/limit-chatgpt-use-iphone";
 const { title, description, headline } = getRoute(path);
-const schema = blogPostSchema(path, [], true);
+const faqs = [
+  { question: "Is ChatGPT addiction a real condition?", answer: "No, not as a clinical diagnosis. A 2025 paper argued against the construct directly, noting that heavy use alone does not equal addiction. What does have evidence behind it is the association between heavier use and loneliness, emotional dependence and less time with other people, found in a four-week randomised study by the MIT Media Lab and OpenAI." },
+  { question: "How do I set a time limit on ChatGPT on iPhone?", answer: "Settings, Screen Time, App Limits, Add Limit, find ChatGPT and set your time, then turn on Block at End of Limit. On iOS 27 this lives under Time Allowances instead. Add a Screen Time passcode or you can lift the limit whenever you reach it." },
+  { question: "Does blocking the ChatGPT app also block Siri's ChatGPT?", answer: "No, and this is the step most people miss. The Siri integration is separate and stays available after you block the app and the website. Turn it off at Settings, Screen Time, Intelligence and Siri, ChatGPT Extension, Don't Allow." },
+  { question: "How much ChatGPT use is too much?", answer: "No organisation publishes a threshold, and the number on its own tells you little. The more useful test is whether it is displacing sleep, work or people, and whether you can stop when you intend to. Heavy work use with no cost attached is a different thing from two hours of evening conversation." },
+  { question: "Can I block Character.AI and other chatbots the same way?", answer: "Yes. The app limit and the website block work the same for any chatbot app, so add each app and each domain you want covered. Only ChatGPT has the Siri integration to worry about, so the third step applies to it specifically." },
+  { question: "Should I block AI during work hours too?", answer: "Probably not with a blanket block, since for many people it is a work tool. A more realistic setup is leaving it available during work hours and blocking it in the evening, which is when the use that bothers people usually happens. Research has linked heavy reliance on AI tools to reduced critical thinking effort, so if the concern is work quality rather than time, that is a different problem than a time limit solves." },
+];
+const schema = blogPostSchema(path, faqs, true);
 
 const LimitChatgptUseIphone = () => {
   useEffect(() => {
@@ -58,6 +67,17 @@ const LimitChatgptUseIphone = () => {
           <h2>{"Which pattern are you actually in?"}</h2>
           <p>{"Researchers describe three different things people mean by heavy chatbot use: escapist roleplay, emotional attachment to an AI companion, and endless question and answer loops."}</p>
           <p>{"They are not the same problem. A work habit of asking fifty questions a day responds well to a time limit. Attachment to a companion app does not, and a Screen Time setting is the wrong tool for it. If your use is tied to loneliness, anxiety or low mood, that is worth raising with a professional rather than solving with a blocker."}</p>
+          <section className="mt-14 border-t border-border pt-8" aria-labelledby="chatgpt-faq">
+            <h2 id="chatgpt-faq">Frequently asked questions</h2>
+            <Accordion type="single" collapsible className="mt-6">
+              {faqs.map((faq, index) => (
+                <AccordionItem key={faq.question} value={`faq-${index}`}>
+                  <AccordionTrigger className="text-left text-base font-semibold">{faq.question}</AccordionTrigger>
+                  <AccordionContent forceMount className="leading-relaxed text-muted-foreground">{faq.answer}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </section>
         </article>
       </main>
       <Footer />

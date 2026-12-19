@@ -173,3 +173,8 @@
 
 - [x] Add supplied article, exact metadata, today's dates and discovery entries without FAQs
 - [x] Verify raw HTML, linked schema, blog order and desktop/mobile navigation
+
+# ChatGPT limit FAQs
+
+- [x] Add six supplied FAQs with matching schema and update the modified date
+- [x] Verify raw HTML, accordion behavior and discovery order
