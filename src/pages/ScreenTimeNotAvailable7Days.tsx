@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import Footer from "@/components/pause/Footer";
 import Navbar from "@/components/pause/Navbar";
 import PostDates from "@/components/pause/PostDates";
@@ -10,7 +11,15 @@ import { getRoute } from "@/prerender-routes";
 
 const path = "/blog/screen-time-not-available-7-days";
 const { title, description, headline } = getRoute(path);
-const schema = blogPostSchema(path, [], true);
+export const faqs = [
+  { question: "What does \"Screen Time has not been available for 7 days\" mean?", answer: "It means your iPhone has not received a Screen Time report from the device named in the message for a week. Apple's wording points you at the internet connection and the iCloud sign-in, but the most common real cause is two devices sharing the same name, usually after a phone was replaced." },
+  { question: "Are my Screen Time limits still working while this message shows?", answer: "Usually not, and this is the part that catches people out. When reports stop arriving, the settings on that device have generally stopped applying too, so apps you thought were limited are open. Treat the message as a warning that enforcement has stopped, not just that the chart is empty." },
+  { question: "Why does renaming the iPhone fix it?", answer: "Screen Time identifies devices by name. If a new iPhone was set up with the same name as the one it replaced, reports can keep being attributed to a device that no longer reports anything. Renaming the newer device at Settings, General, About, Name separates them. Restart both phones afterwards, the child's first." },
+  { question: "How long does it take to come back after I fix it?", answer: "Usually a few minutes, and people often see the error and the red exclamation mark clear almost immediately after a rename and restart. Give it up to a day before deciding a fix has failed, since reports sync on Apple's schedule rather than on demand." },
+  { question: "Will I get the missing week of data back?", answer: "No. The data was never collected or never delivered, so there is nothing to recover. The fixes restore reporting going forward only. If you need the history, that week is gone." },
+  { question: "Does this happen on your own iPhone, or only with Family Sharing?", answer: "Both, though it is far more common with Family Sharing because the report has to travel between two people's devices. On a single iPhone the usual causes are App and Website Activity being switched off, or Share Across Devices failing to pull data from an iPad or Mac that is signed in to the same Apple Account." },
+];
+const schema = blogPostSchema(path, faqs, true);
 
 const ScreenTimeNotAvailable7Days = () => {
   useEffect(() => {
@@ -60,6 +69,17 @@ const ScreenTimeNotAvailable7Days = () => {
           <p>{"You are not doing anything wrong. Apple has confirmed Screen Time bugs before, including one that reset settings and silently removed limits altogether, and reports continued after the fix shipped."}</p>
           <p>{"That is the honest limitation of Screen Time as a self-control tool. It depends on iCloud sync, and when sync fails it fails quietly, leaving you to assume limits are running when they are not. If you are trying to limit your own use, a blocker that works on the device itself does not have that failure mode. Pause is free and does not rely on a sync round trip to hold a block."}</p>
           <p>{"Worth checking while you are here: \""}<Link to="/blog/blocked-app-still-works-in-browser">whether your limits are being bypassed in a browser</Link>{"\", which is a separate and very common reason limits look broken."}</p>
+          <section className="mt-14 border-t border-border pt-8" aria-labelledby="not-available-faq">
+            <h2 id="not-available-faq">Frequently asked questions</h2>
+            <Accordion type="single" collapsible className="mt-6">
+              {faqs.map((faq, index) => (
+                <AccordionItem key={faq.question} value={`faq-${index}`}>
+                  <AccordionTrigger className="text-left text-base font-semibold">{faq.question}</AccordionTrigger>
+                  <AccordionContent forceMount className="leading-relaxed text-muted-foreground">{faq.answer}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </section>
         </article>
       </main>
       <Footer />

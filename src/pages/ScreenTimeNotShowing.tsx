@@ -59,7 +59,7 @@ const ScreenTimeNotShowing = () => {
             <h1>{headline}</h1>
             <PostDates path={path} showModified className="mt-4" />
           </header>
-          <p className="blog-callout">{"Short answer: Screen Time only records while App and Website Activity is switched on, so an empty report almost always means that setting is off, that the data is not reaching the device you are looking at, or that Screen Time was reset at some point. The message \"Screen Time has not been available for 7 days\" means no new usage data has arrived from that device for a week."}</p>
+          <p className="blog-callout">{"Short answer: Screen Time only records while App and Website Activity is switched on, so an empty report almost always means that setting is off, that the data is not reaching the device you are looking at, or that Screen Time was reset at some point. The message \""}<Link to="/blog/screen-time-not-available-7-days">Screen Time has not been available for 7 days</Link>{"\" means no new usage data has arrived from that device for a week."}</p>
           <p>{"Here are the four causes, in the order worth checking."}</p>
           <h2>{"Check App and Website Activity first"}</h2>
           <p>{"This is the setting the whole feature depends on, and it is the one most people have never looked at."}</p>
