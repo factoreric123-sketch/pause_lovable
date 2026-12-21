@@ -11,6 +11,7 @@ import Terms from "./pages/Terms";
 import Contact from "./pages/Contact";
 import FaqPage from "./pages/FaqPage";
 import Blog from "./pages/Blog";
+import ScreenTimeNotAvailable7Days from "./pages/ScreenTimeNotAvailable7Days";
 import LimitChatgptUseIphone from "./pages/LimitChatgptUseIphone";
 import StopReinstallingApps from "./pages/StopReinstallingApps";
 import BlockSnapchatIphone from "./pages/BlockSnapchatIphone";
@@ -63,6 +64,7 @@ const AppShell = () => {
           <Route path="/contact" element={<Contact />} />
           <Route path="/faq" element={<FaqPage />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/screen-time-not-available-7-days" element={<ScreenTimeNotAvailable7Days />} />
           <Route path="/blog/limit-chatgpt-use-iphone" element={<LimitChatgptUseIphone />} />
           <Route path="/blog/stop-reinstalling-apps" element={<StopReinstallingApps />} />
           <Route path="/blog/block-snapchat-iphone" element={<BlockSnapchatIphone />} />
