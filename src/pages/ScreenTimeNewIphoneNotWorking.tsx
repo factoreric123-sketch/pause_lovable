@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import Footer from "@/components/pause/Footer";
 import Navbar from "@/components/pause/Navbar";
 import PostDates from "@/components/pause/PostDates";
@@ -10,7 +11,15 @@ import { getRoute } from "@/prerender-routes";
 
 const path = "/blog/screen-time-new-iphone-not-working";
 const { title, description, headline } = getRoute(path);
-const schema = blogPostSchema(path, [], true);
+export const faqs = [
+  { question: "Does Screen Time transfer to a new iPhone?", answer: "The settings usually do. App Limits, Downtime, Communication settings and the Screen Time passcode come across with a standard transfer or backup restore. The usage history mostly does not, and the enforcement sometimes does not either, which is why limits can appear in the list on a new iPhone while no longer blocking anything." },
+  { question: "Why are my App Limits not blocking apps on my new iPhone?", answer: "Most often the limit transferred as a record rather than as a working rule. Delete it and recreate it on the new phone rather than editing it, then set a Screen Time passcode and switch Block at End of Limit back on. If the new iPhone runs iOS 27, also check whether the app sits in the category you actually limited." },
+  { question: "Where did my App Limits go on my new iPhone?", answer: "If the new phone runs iOS 27, App Limits are called Time Allowances and Downtime is called Screen Time Schedule. Both are under Settings, Screen Time. Time Allowances apply to app categories rather than single apps, so an old per-app limit will not appear as one." },
+  { question: "Can I get my old Screen Time history back on a new phone?", answer: "No. The usage detail does not reliably survive the move, and nothing on the new device restores it. If you want a record before switching phones in future, screenshot the weekly view in Settings, Screen Time, See All App and Website Activity." },
+  { question: "Should I set up a new iPhone as new to fix Screen Time?", answer: "Rarely worth it. Setting up as new wipes everything else you were trying to keep, and the six causes above fix the problem in almost every case. Try the device rename first, since that one resolves it fastest when it is the cause." },
+  { question: "Does the same thing happen to a child's iPhone?", answer: "Yes, and more often, because the report has to travel between two people's devices. Check the child's phone is online and signed in, that both phones run the same iOS version, and that the new phone was not given the old phone's name. Until it is fixed, assume no limits are being enforced on that device." },
+];
+const schema = blogPostSchema(path, faqs, true);
 
 const ScreenTimeNewIphoneNotWorking = () => {
   useEffect(() => {
@@ -60,6 +69,17 @@ const ScreenTimeNewIphoneNotWorking = () => {
           <h2>{"Why nobody warns you"}</h2>
           <p>{"This is the real problem with relying on Screen Time to control your own use. It fails silently. There is no alert, no badge and no email telling you your limits stopped running, so you find out when you notice you have been scrolling freely for a fortnight."}</p>
           <p>{"Pause is free and blocks on the device itself, so there is no transfer step that can quietly switch it off."}</p>
+          <section className="mt-14 border-t border-border pt-8" aria-labelledby="new-iphone-faq">
+            <h2 id="new-iphone-faq">Frequently asked questions</h2>
+            <Accordion type="single" collapsible className="mt-6">
+              {faqs.map((faq, index) => (
+                <AccordionItem key={faq.question} value={`faq-${index}`}>
+                  <AccordionTrigger className="text-left text-base font-semibold">{faq.question}</AccordionTrigger>
+                  <AccordionContent forceMount className="leading-relaxed text-muted-foreground">{faq.answer}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </section>
         </article>
       </main>
       <Footer />

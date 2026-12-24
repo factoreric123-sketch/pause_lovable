@@ -82,6 +82,7 @@ const ScreenTimeNotWorking = () => {
             <li><strong>Date and time changes.</strong> Users have reported that turning off automatic date and time and moving the clock defeats schedule-based limits. Locking date and time under Content and Privacy Restrictions reduces this.</li>
           </ol>
           <p>If none of those fix it, restart the phone, check for an iOS update, then turn Screen Time off and back on. That resets the stored data and clears a lot of odd behaviour.</p>
+          <p>If the trouble started with a new phone, see our guide to <Link to="/blog/screen-time-new-iphone-not-working">Screen Time not working after setting up a new iPhone</Link>.</p>
           <h2>The second problem, which is not a fault</h2>
           <p>If a shield appeared and you tapped through it, nothing is broken.</p>
           <p>When you reach a limit, iOS offers you options. One More Minute. Remind Me in 15 Minutes. Ignore Limit for Today. Those are deliberate. Apple built Screen Time primarily for parents managing a child’s device, where the parent holds the passcode, and the child does not.</p>
