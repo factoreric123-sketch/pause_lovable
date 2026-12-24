@@ -38,6 +38,17 @@ const Blog = () => {
             <article className="surface-card surface-card-hover p-7 sm:p-9">
               <p className="text-sm font-semibold text-accent">Screen Time</p>
               <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
+                <Link to="/blog/screen-time-new-iphone-not-working" className="transition-colors hover:text-accent">Screen Time Not Working After a New iPhone? 6 Fixes</Link>
+              </h3>
+              <PostDates path="/blog/screen-time-new-iphone-not-working" className="mt-3" />
+              <p className="mt-4 leading-relaxed text-muted-foreground">Your limits came across but stopped enforcing, or vanished without warning. Here is why a new iPhone breaks Screen Time, and how to fix each cause.</p>
+              <Link to="/blog/screen-time-new-iphone-not-working" className="mt-6 inline-flex items-center gap-2 font-semibold text-accent transition-opacity hover:opacity-80">
+                Read article <ArrowRight className="h-4 w-4" />
+              </Link>
+            </article>
+            <article className="surface-card surface-card-hover p-7 sm:p-9">
+              <p className="text-sm font-semibold text-accent">Screen Time</p>
+              <h3 className="mt-3 text-2xl font-bold sm:text-3xl">
                 <Link to="/blog/screen-time-not-available-7-days" className="transition-colors hover:text-accent">Screen Time Has Not Been Available for 7 Days? 6 Fixes</Link>
               </h3>
               <PostDates path="/blog/screen-time-not-available-7-days" className="mt-3" />

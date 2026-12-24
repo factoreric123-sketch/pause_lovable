@@ -8,6 +8,7 @@ export default defineTool({
   annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false },
   handler: () => {
     const links = {
+      screen_time_new_iphone_not_working: "https://pauseappblocker.com/blog/screen-time-new-iphone-not-working",
       screen_time_not_available_7_days: "https://pauseappblocker.com/blog/screen-time-not-available-7-days",
       limit_chatgpt_use_iphone: "https://pauseappblocker.com/blog/limit-chatgpt-use-iphone",
       stop_reinstalling_apps: "https://pauseappblocker.com/blog/stop-reinstalling-apps",

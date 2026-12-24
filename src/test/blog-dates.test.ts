@@ -5,6 +5,7 @@ import { formatBlogDate } from "@/lib/blog-dates";
 
 // Approved first-added commit dates (UTC), with approved genuine-edit dates.
 const approvedDates = [
+  ["/blog/screen-time-new-iphone-not-working", "2026-12-24", "2026-12-24"],
   ["/blog/screen-time-not-available-7-days", "2026-12-21", "2026-12-21"],
   ["/blog/limit-chatgpt-use-iphone", "2026-12-18", "2026-12-19"],
   ["/blog/stop-reinstalling-apps", "2026-12-16", "2026-12-16"],
@@ -162,7 +163,7 @@ describe("approved blog dates", () => {
     expect(post).toMatchObject({ datePublished: published, dateModified: modified });
   });
 
-  it("covers all 38 current posts without unverified dates", () => {
+  it("covers all 39 current posts without unverified dates", () => {
     expect(BLOG_POSTS.map(post => post.path).sort()).toEqual(approvedDates.map(([path]) => path).sort());
   });
 
@@ -171,13 +172,13 @@ describe("approved blog dates", () => {
     expect(formatBlogDate("2026-09-22")).toBe("22 September 2026");
   });
 
-  it("orders the index newest first with consecutive positions 1 to 38", () => {
+  it("orders the index newest first with consecutive positions 1 to 39", () => {
     const collection = blogIndexSchema()["@graph"].find(node => node["@type"] === "CollectionPage");
     if (!collection || !("mainEntity" in collection) || !collection.mainEntity) throw new Error("Missing blog collection");
     const items = collection.mainEntity.itemListElement;
     const expected = [...approvedDates].sort((a, b) => b[1].localeCompare(a[1]));
     expect(items.map(item => item.url)).toEqual(expected.map(([path]) => `https://pauseappblocker.com${path}`));
-    expect(items.map(item => item.position)).toEqual(Array.from({ length: 38 }, (_, index) => index + 1));
+    expect(items.map(item => item.position)).toEqual(Array.from({ length: 39 }, (_, index) => index + 1));
   });
   it("links the blog collection to its site and organization with two breadcrumb levels", () => {
     const graph = blogIndexSchema()["@graph"];
